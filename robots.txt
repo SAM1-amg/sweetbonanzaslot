@@ -1,0 +1,5 @@
+User-agent: *
+Crawl-delay: 1
+Host: https://sweetbonanzaslot.icu/
+Sitemap: http://sweetbonanzaslot.icu/sitemap.xml
+
